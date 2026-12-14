@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FCFAF6" />
+    <meta name="description" content="MowSche — a personal class schedule maker and academic planner." />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>MowSche</title>
+    <script>
+      try {
+        var p = JSON.parse(localStorage.getItem('mowsche:prefs') || '{}');
+        var t = p.theme || 'light';
+        if (t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-mUgmthzA.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CZOCE6po.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
